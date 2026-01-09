@@ -1,0 +1,13 @@
+python src\ingest.py
+
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+.\.venv\Scripts\Activate.ps1
+
+uvicorn src.app:app --reload
+
+http://localhost:8000/docs
+
+
+

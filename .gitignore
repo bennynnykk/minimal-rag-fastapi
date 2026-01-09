@@ -1,0 +1,13 @@
+.venv/
+venv/
+*.pkl
+*.index
+*.bin
+__pycache__/
+*.pdf
+.env
+__pycache__/
+*.pkl
+*.index
+*.bin
+*.exe
